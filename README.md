@@ -93,20 +93,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bscscan Agentic Access](https://apis.io/agentic-access/bscscan/bscscan-agentic-access/)
+- [BscScan Agentic Access](https://apis.io/agentic-access/bscscan/bscscan-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
 - [BscScan Account Balance Response](https://apis.io/schemas/bscscan/account-balance/)
-- [BscScan BEP-20 Token Transfer Event](https://apis.io/schemas/bscscan/token-transfer/)
-- [BscScan Transaction](https://apis.io/schemas/bscscan/transaction/)
+- [Post.contract.verifysourcecode](https://apis.io/schemas/bscscan/bscscan-post-contract-verifysourcecode/)
+- [ProxyResponseNOTOK](https://apis.io/schemas/bscscan/bscscan-proxy-response-notok/)
+- [ProxyResponseOK](https://apis.io/schemas/bscscan/bscscan-proxy-response-ok/)
+- [ResponseNOTOK](https://apis.io/schemas/bscscan/bscscan-response-notok/)
+- [ResponseOK](https://apis.io/schemas/bscscan/bscscan-response-ok/)
+- [Result.account.addresstokenbalance](https://apis.io/schemas/bscscan/bscscan-result-account-addresstokenbalance/)
+- [Result.account.addresstokennftbalance](https://apis.io/schemas/bscscan/bscscan-result-account-addresstokennftbalance/)
+- [Result.account.addresstokennftinventory](https://apis.io/schemas/bscscan/bscscan-result-account-addresstokennftinventory/)
+- [Result.account.balance](https://apis.io/schemas/bscscan/bscscan-result-account-balance/)
+- [Result.account.balancehistory](https://apis.io/schemas/bscscan/bscscan-result-account-balancehistory/)
+- [Result.account.balancemulti](https://apis.io/schemas/bscscan/bscscan-result-account-balancemulti/)
+- [ResultArrayOfObjects](https://apis.io/schemas/bscscan/bscscan-result-array-of-objects/)
+- [Result.block.getblockcountdown](https://apis.io/schemas/bscscan/bscscan-result-block-getblockcountdown/)
+- [Result.contract.checkverifystatus](https://apis.io/schemas/bscscan/bscscan-result-contract-checkverifystatus/)
+- [Result.contract.getcontractcreation](https://apis.io/schemas/bscscan/bscscan-result-contract-getcontractcreation/)
+- [Result.gastracker.gasoracle](https://apis.io/schemas/bscscan/bscscan-result-gastracker-gasoracle/)
+- [Result.proxy.eth_blockNumber](https://apis.io/schemas/bscscan/bscscan-result-proxy-eth-block-number/)
+- [Result.proxy.eth_estimateGas](https://apis.io/schemas/bscscan/bscscan-result-proxy-eth-estimate-gas/)
+- [Result.proxy.eth_gasPrice](https://apis.io/schemas/bscscan/bscscan-result-proxy-eth-gas-price/)
+- [Result.proxy.eth_getBlockTransactionCountByNumber](https://apis.io/schemas/bscscan/bscscan-result-proxy-eth-get-block-transaction-count-by-number/)
+- [Result.stats.chainsize](https://apis.io/schemas/bscscan/bscscan-result-stats-chainsize/)
+- [Result.stats.dailyavgblocksize](https://apis.io/schemas/bscscan/bscscan-result-stats-dailyavgblocksize/)
+- [Result.stats.dailyavgblocktime](https://apis.io/schemas/bscscan/bscscan-result-stats-dailyavgblocktime/)
+- [Result.stats.dailyavggaslimit](https://apis.io/schemas/bscscan/bscscan-result-stats-dailyavggaslimit/)
+- …and 15 more published on APIs.io
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Bscscan Context](https://apis.io/jsonld/bscscan/bscscan-context/)
 - [context Context](https://apis.io/jsonld/bscscan/context/)
 
 #### Examples (4)
@@ -133,19 +157,20 @@ Postman and Open Collection request collections.
 - [BscScan Accounts Tokens API](https://apis.io/collections/bscscan/open-bscscan-tokens-api/)
 - [BscScan Accounts Transactions API](https://apis.io/collections/bscscan/open-bscscan-transactions-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [BscScan — jsonschema rules](https://apis.io/rules/bscscan/bscscan-jsonschema-spectral-rules/)
+- [BscScan API Rules](https://apis.io/rules/bscscan/bscscan-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bscscan Authentication](https://apis.io/security/bscscan/bscscan-authentication/)
-- [Bscscan Domain Security](https://apis.io/security/bscscan/bscscan-domain-security/)
-- [Bscscan Vulnerability Disclosure](https://apis.io/security/bscscan/bscscan-vulnerability-disclosure/)
+- [BscScan Authentication](https://apis.io/security/bscscan/bscscan-authentication/)
+- [BscScan Domain Security](https://apis.io/security/bscscan/bscscan-domain-security/)
+- [BscScan Vulnerability Disclosure](https://apis.io/security/bscscan/bscscan-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -153,10 +178,11 @@ Published plans, tiers and prices.
 
 - [Plans](https://apis.io/plans/bscscan/plans/)
 
-#### Rate limits (1)
+#### Rate limits (2)
 
 Published request limits.
 
+- [BscScan Rate Limits](https://apis.io/rate-limits/bscscan/bscscan-rate-limits/)
 - [Rate Limits](https://apis.io/rate-limits/bscscan/rate-limits/)
 
 #### FinOps (1)
@@ -170,21 +196,23 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://bscscan.com)
+- [Documentation](https://docs.bscscan.com/)
+- [Getting started](https://docs.etherscan.io/make-your-first-call)
 
 ## API Evangelist rating
 
-**Kin Score 35.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 54.4 |
+| Contract quality | 61.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 0.0 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 24.8** — agent-aware
+**Agent readiness 25.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,6 +235,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
